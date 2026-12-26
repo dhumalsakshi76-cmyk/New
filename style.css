@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+ 
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f5f3;
+}
+ 
+/* HOME PAGE */
+ 
+.home {
+    text-align: center;
+    padding: 120px 20px;
+}
+ 
+.home h1 {
+    color: #21613e;
+}
+ 
+/* PROFILE PAGE */
+ 
+.profile {
+    text-align: center;
+    background: white;
+    padding: 40px 20px;
+    margin: 60px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #ccc;
+}
+ 
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+ 
+.profile h1 {
+    color: #21613e;
+}
+ 
+/* BUTTONS */
+ 
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #287a48;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px;
+    font-size: 15px;
+}
+ 
+.btn:hover {
+    background: #18552f;
+}
+ 
+/* RESUME PAGE */
+ 
+.resume {
+    max-width: 850px;
+    margin: 30px auto;
+    background: white;
+    box-shadow: 0 4px 15px #ccc;
+}
+ 
+.header {
+    background: #e1f0e5;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    border-bottom: 5px solid #287a48;
+}
+ 
+.header img {
+    width: 140px;
+    height: 160px;
+    object-fit: cover;
+    border: 4px solid #287a48;
+}
+ 
+.header h1 {
+    color: #21613e;
+    margin-bottom: 10px;
+}
+ 
+.header p {
+    margin: 6px 0;
+}
+ 
+.content {
+    padding: 25px 40px;
+}
+ 
+.content h3 {
+    color: #21613e;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+ 
+.content p {
+    margin: 5px 0 15px 25px;
+    line-height: 1.5;
+}
+ 
+.buttons {
+    text-align: center;
+    padding: 20px;
+}
+ 
+/* MOBILE VIEW */
+ 
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+ 
+    .content {
+        padding: 20px;
+    }
+ 
+    .content p {
+        margin-left: 10px;
+    }
+}
+ 
+/* PRINT RESUME */
+ 
+@media print {
+    body {
+        background: white;
+    }
+ 
+    .resume {
+        margin: 0;
+        box-shadow: none;
+    }
+ 
+    .buttons {
+        display: none;
+    }
+}
